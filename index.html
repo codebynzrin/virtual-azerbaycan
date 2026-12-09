@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Virtual Azərbaycan — ölkənin şəhər və bölgələrini kəşf et.">
+    <title>Virtual Azərbaycan — Kəşf et</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body >
+    <header class="site-header">
+        <a class="brand" href="#ana" aria-label="Virtual Azərbaycan — ana səhifə">
+            <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>virtual<span class="brand-accent">azərbaycan</span></span>
+        </a>
+        <nav id="main-nav" class="main-nav" aria-label="Əsas naviqasiya">
+            <a class="nav-link active" href="#ana">Ana səhifə</a>
+            <a class="nav-link" href="#mekanlar">Məkanlar</a>
+            <a class="nav-link" href="#haqqinda">Layihə haqqında</a>
+        </nav>
+        <details class="mobile-menu">
+            <summary aria-label="Menyunu aç">☰</summary>
+            <nav class="mobile-nav" aria-label="Mobil naviqasiya">
+                <a href="#ana">Ana səhifə</a>
+                <a href="#mekanlar">Məkanlar</a>
+                <a href="#haqqinda">Layihə haqqında</a>
+            </nav>
+        </details>
+        <a class="header-cta" href="#mekanlar">Kəşfə başla <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="ana">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> Bir ölkə. Min hekayə.</p>
+                <h1 id="hero-title">Azərbaycanı<br><em>öz ritmində</em> kəşf et.</h1>
+                <p class="hero-description">Şəhərlərin küçələrindən təbiətin sakitliyinə — səyahətinə buradan başla.</p>
+                <a class="primary-button" href="#mekanlar">Məkanları kəşf et <span aria-hidden="true">→</span></a>
+                <div class="hero-note"><span class="note-line"></span><span>Yaxınını seç. Yeni bir yol tap.</span></div>
+            </div>
+            <figure class="hero-art">
+                <img class="hero-photo" src="assets/mountain-lake.jpg" alt="Dağ gölünün sahilində qayıq, arxa planda meşə və uca qayalı dağlar">
+                <figcaption class="art-caption">Dağ və göl mənzərəsi</figcaption>
+            </figure>
+            <div class="hero-index" aria-hidden="true">01 <span></span> 06</div>
+        </section>
+
+        <section id="mekanlar" class="places-section" aria-labelledby="places-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow section-eyebrow">Sənin növbəti dayanacağın</p>
+                    <h2 id="places-title">Haradan başlayaq?</h2>
+                </div>
+                <p class="section-intro">Hər bölgənin öz əhvalı var.<br>Bu gün hansına yaxındırsan?</p>
+            </div>
+
+            <div class="explore-tools">
+                <label class="search-box" for="place-search">
+                    <span aria-hidden="true">⌕</span>
+                    <input id="place-search" type="search" placeholder="Şəhər və ya bölgə axtar..." autocomplete="off">
+                </label>
+                <label class="filter-select-label" for="place-filter">Növ</label>
+                <select id="place-filter" class="filter-select" aria-label="Məkanları növə görə süzgəcdən keçir">
+                    <option value="hamisi">Hamısı · 06</option>
+                    <option value="şəhər">Şəhər</option>
+                    <option value="təbiət">Təbiət</option>
+                    <option value="mədəniyyət">Mədəniyyət</option>
+                </select>
+            </div>
+
+            <div class="places-grid" id="places-grid" aria-live="polite">
+                <article class="place-card card-baku" data-category="şəhər mədəniyyət" data-name="Bakı">
+                    <details class="place-details">
+                    <summary class="place-link" aria-label="Bakı məkan məlumatını aç">
+                        <div class="place-visual visual-baku"><span class="visual-tag">PAYTAXT</span><span class="visual-symbol" aria-hidden="true">B</span><span class="visual-coordinate">40° 23′ N</span></div>
+                        <div class="place-info"><div><p class="place-type">Şəhər <span>·</span> Mədəniyyət</p><h3>Bakı</h3></div><span class="card-arrow" aria-hidden="true">↓</span></div>
+                    </summary>
+                    <div class="place-description">
+                        <p class="detail-intro">Bakının tarixi mərkəzindən müasir memarlığına qədər şəhər gəzintisi.</p>
+                        <h4>Gəzməli yerlər</h4>
+                        <ul class="sight-list">
+                            <li><details class="sight-detail"><summary><strong>İçərişəhər</strong><span>Qız qalası və Şirvanşahlar sarayı ilə tarixi küçələri gəz.</span></summary><p>UNESCO-nun Ümumdünya İrs Siyahısındakı İçərişəhərdə dar küçələri, Qız qalasını və Şirvanşahlar sarayını bir gəzinti marşrutunda görə bilərsən.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Heydər Əliyev Mərkəzi</strong><span>Zaha Hadidin layihələndirdiyi müasir memarlıq nümunəsi.</span></summary><p>Mərkəzin dalğavari memarlıq quruluşuna bax, sonra binadakı sərgi və muzey kolleksiyalarını araşdır.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Azərbaycan Milli Xalça Muzeyi</strong><span>Xalçaçılıq ənənələri və dekorativ sənətlə tanış ol.</span></summary><p>Xalça formasında layihələndirilmiş binada Azərbaycan xalçaçılığının nümunələri və dekorativ sənət kolleksiyaları nümayiş olunur.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Atəşgah və Yanardağ</strong><span>Abşeronun od irsi ilə bağlı iki tanınmış məkan.</span></summary><p>Atəşgah məbədi və Yanardağda təbii alov hadisəsi ilə bağlı tarixə, izahlı ekspozisiyalara və muzeylərə bax.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Şəhər mərkəzinin tarixi memarlığı</strong><span>19-cu əsrin sonu və neft bumu dövründən qalan binalar.</span></summary><p>Şəhər mərkəzində neft bumu dövründə tikilmiş, müxtəlif memarlıq üslublarını birləşdirən binalar boyunca piyada gəz.</p></details></li>
+                        </ul>
+                        <a class="official-link" href="https://azerbaijan.travel/best-historical-and-cultural-sights-in-baku" target="_blank" rel="noopener">Rəsmi turizm məlumatı <span aria-hidden="true">↗</span></a>
+                    </div>
+                    </details>
+                </article>
+                <article class="place-card card-sheki" data-category="mədəniyyət təbiət" data-name="Şəki">
+                    <details class="place-details">
+                    <summary class="place-link" aria-label="Şəki məkan məlumatını aç">
+                        <div class="place-visual visual-sheki"><span class="visual-tag">İRİS</span><span class="visual-symbol" aria-hidden="true">Ş</span><span class="visual-coordinate">41° 12′ N</span></div>
+                        <div class="place-info"><div><p class="place-type">Mədəniyyət <span>·</span> Təbiət</p><h3>Şəki</h3></div><span class="card-arrow" aria-hidden="true">↓</span></div>
+                    </summary>
+                    <div class="place-description">
+                        <p class="detail-intro">Şəkinin tarixi mərkəzini, karvansaraylarını və sənətkarlıq emalatxanalarını kəşf et.</p>
+                        <h4>Gəzməli yerlər</h4>
+                        <ul class="sight-list">
+                            <li><details class="sight-detail"><summary><strong>Şəki Xan Sarayı</strong><span>Qala divarları daxilindəki sarayı və şəbəkə pəncərələrini gör.</span></summary><p>18-ci əsrin sonlarında xanların inzibati binası kimi tikilən saray divar rəsmləri, naxışları və yapışqansız hazırlanan rəngli şəbəkə pəncərələri ilə seçilir.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Yuxarı Karvansaray</strong><span>Şəkinin tarixi ticarət yolları ilə bağlı karvansaray.</span></summary><p>18-ci əsrə aid karvansaray Şəkinin tarixi mərkəzində yerləşir. Burada karvan ticarəti dövrünün memarlıq quruluşu ilə tanış ola bilərsən.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Kiş Alban məbədi</strong><span>Şəki yaxınlığındakı Kiş kəndində yerləşən tarixi məbəd.</span></summary><p>Kiş kəndindəki məbəd Şəki ətrafında ziyarət edilən əsas tarixi məkanlardandır; kəndə səfəri ayrıca yarım günlük gəzinti kimi planlaşdırmaq olar.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Şəkixanovların evi</strong><span>Şəki xanlarının yaşayış memarlığı ilə tanış ol.</span></summary><p>Tarixi yaşayış binası Şəki xanlarının gündəlik həyatı və yerli memarlıq ənənələri haqqında təsəvvür yaradır.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>ABAD və Şəbəkə emalatxanaları</strong><span>Keramika, tətbiqi sənət və şəbəkə işi nümunələrinə bax.</span></summary><p>Emalatxana və sənət mərkəzlərində yerli ustaların keramika, tətbiqi sənət və şəbəkə hazırlama işləri ilə tanış ol.</p></details></li>
+                        </ul>
+                        <a class="official-link" href="https://azerbaijan.travel/explore-the-history-of-shaki" target="_blank" rel="noopener">Rəsmi turizm məlumatı <span aria-hidden="true">↗</span></a>
+                    </div>
+                    </details>
+                </article>
+                <article class="place-card card-gabala" data-category="təbiət" data-name="Qəbələ">
+                    <details class="place-details">
+                    <summary class="place-link" aria-label="Qəbələ məkan məlumatını aç">
+                        <div class="place-visual visual-gabala"><span class="visual-tag">DAĞ HƏVASI</span><span class="visual-symbol" aria-hidden="true">Q</span><span class="visual-coordinate">40° 58′ N</span></div>
+                        <div class="place-info"><div><p class="place-type">Təbiət</p><h3>Qəbələ</h3></div><span class="card-arrow" aria-hidden="true">↓</span></div>
+                    </summary>
+                    <div class="place-description">
+                        <p class="detail-intro">Göl mənzərəsindən dağ fəaliyyətlərinə və qədim Qəbələnin izlərinə qədər fərqli dayanacaqlar.</p>
+                        <h4>Gəzməli yerlər</h4>
+                        <ul class="sight-list">
+                            <li><details class="sight-detail"><summary><strong>Nohur gölü</strong><span>Meşə və dağ mənzərələri arasında göl kənarı istirahət.</span></summary><p>Qafqaz dağları və meşə mənzərələri ilə əhatələnən göldə qayıq gəzintisi, balıq ovu və ətrafda piyada gəzinti imkanları var.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Tufandağ Dağ-Yay Qış Turizm Kompleksi</strong><span>İlin fəslinə uyğun dağ və açıq hava fəaliyyətləri.</span></summary><p>Qəbələ şəhər mərkəzindən təxminən 4 km məsafədəki kompleksdə qış mövsümündə xizək, digər fəsillərdə isə dağ və açıq hava fəaliyyətləri təklif olunur.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Qədim Qəbələ arxeoloji ərazisi</strong><span>Çuxur Qəbələ kəndində qədim şəhərin qalıqları və muzey.</span></summary><p>Çuxur Qəbələdə qədim şəhərin qazıntı sahələrini və ərazinin tarixini izah edən muzeyi gəzə bilərsən.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Nic kəndi və Çotari kilsəsi</strong><span>Udi icmasının tarixi və bərpa edilmiş 17-ci əsr kilsəsi.</span></summary><p>Nic kəndində Udi icmasının tarixi və ənənələri ilə tanış ol; kənd mərkəzinə yaxın bərpa edilmiş Çotari kilsəsini ziyarət et.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Qəbələnd əyləncə mərkəzi</strong><span>Ailəvi istirahət və əyləncə üçün nəzərdə tutulmuş kompleks.</span></summary><p>Qəbələnd şəhər xəritəsində göstərilən əyləncə mərkəzidir. Səfərdən əvvəl mövsümi iş saatlarını rəsmi mənbədən yoxla.</p></details></li>
+                        </ul>
+                        <a class="official-link" href="https://azerbaijan.travel/qebele" target="_blank" rel="noopener">Rəsmi turizm məlumatı <span aria-hidden="true">↗</span></a>
+                    </div>
+                    </details>
+                </article>
+                <article class="place-card card-quba" data-category="təbiət mədəniyyət" data-name="Quba">
+                    <details class="place-details">
+                    <summary class="place-link" aria-label="Quba məkan məlumatını aç">
+                        <div class="place-visual visual-quba"><span class="visual-tag">ŞİMAL</span><span class="visual-symbol" aria-hidden="true">Q</span><span class="visual-coordinate">41° 22′ N</span></div>
+                        <div class="place-info"><div><p class="place-type">Təbiət <span>·</span> Mədəniyyət</p><h3>Quba</h3></div><span class="card-arrow" aria-hidden="true">↓</span></div>
+                    </summary>
+                    <div class="place-description">
+                        <p class="detail-intro">Quba şəhərinin tarixi məkanlarından dağ kəndlərinə və təbiət dayanacaqlarına səyahət.</p>
+                        <h4>Gəzməli yerlər</h4>
+                        <ul class="sight-list">
+                            <li><details class="sight-detail"><summary><strong>Tağlı körpü</strong><span>Qudyalçay üzərində 19-cu əsrdə tikilmiş tağlı körpü.</span></summary><p>Qudyalçay üzərindəki tarixi körpü Quba şəhərini Qırmızı qəsəbə ilə birləşdirən əsas memarlıq məkanlarındandır.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Quba Soyqırımı Memorial Kompleksi</strong><span>Tarixi hadisələri anmaq və öyrənmək üçün memorial məkan.</span></summary><p>Memorial kompleks qurbanların xatirəsinə həsr olunub və ziyarətçilərə bölgənin tarixi haqqında məlumat verir.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Qırmızı qəsəbə və Dağ Yəhudiləri Muzeyi</strong><span>Qəsəbənin tarixi və icmasının irsi ilə tanış ol.</span></summary><p>Qudyalçayın şimal sahilindəki Qırmızı qəsəbədə Dağ Yəhudilərinin irsi və qəsəbənin özünəməxsus tarixi ilə tanış ola bilərsən.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Xınalıq kəndi</strong><span>Qafqaz dağlarında yerləşən yüksək dağ kəndi və gəzinti istiqaməti.</span></summary><p>Dağ kəndinə səfər üçün yol, hava və giriş şəraitini əvvəlcədən dəqiqləşdir; ətrafda işarələnmiş piyada marşrutları var.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Qəçrəş rekreasiya zonası</strong><span>Meşəlik ərazidə təbiət və istirahət dayanacağı.</span></summary><p>Quba xəritəsində göstərilən meşəlik rekreasiya zonası şəhər gəzintisinə təbiət dayanacağı əlavə etmək üçün uyğundur.</p></details></li>
+                        </ul>
+                        <a class="official-link" href="https://azerbaijan.travel/quba" target="_blank" rel="noopener">Rəsmi turizm məlumatı <span aria-hidden="true">↗</span></a>
+                    </div>
+                    </details>
+                </article>
+                <article class="place-card card-ganja" data-category="şəhər mədəniyyət" data-name="Gəncə">
+                    <details class="place-details">
+                    <summary class="place-link" aria-label="Gəncə məkan məlumatını aç">
+                        <div class="place-visual visual-ganja"><span class="visual-tag">QƏRB</span><span class="visual-symbol" aria-hidden="true">G</span><span class="visual-coordinate">40° 41′ N</span></div>
+                        <div class="place-info"><div><p class="place-type">Şəhər <span>·</span> Mədəniyyət</p><h3>Gəncə</h3></div><span class="card-arrow" aria-hidden="true">↓</span></div>
+                    </summary>
+                    <div class="place-description">
+                        <p class="detail-intro">Gəncədə tarixi abidələr, şəhər küçələri və mədəniyyət məkanları boyunca gəz.</p>
+                        <h4>Gəzməli yerlər</h4>
+                        <ul class="sight-list">
+                            <li><details class="sight-detail"><summary><strong>Nizami Gəncəvi məqbərəsi</strong><span>Azərbaycanın tanınmış şairinin xatirəsinə ucaldılmış məqbərə.</span></summary><p>12-ci əsr şairi Nizami Gəncəvinin xatirəsinə həsr olunmuş məqbərə Gəncənin əsas mədəniyyət dayanacaqlarındandır.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>İmamzadə kompleksi</strong><span>Məscid və məqbərədən ibarət tarixi-memarlıq kompleksi.</span></summary><p>8-ci əsrə gedib çıxan tarixə malik məscid və məqbərə kompleksi mühüm ziyarət məkanıdır.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Butulka ev</strong><span>Rəngli şüşə butulkalarla bəzədilmiş, şəhərin seçilən evlərindən biri.</span></summary><p>İki mərtəbəli bu fərqli bina rəngli şüşə butulkalarla bəzədilib və Gəncədə foto dayanacağı kimi tanınır.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Cavad xan küçəsi</strong><span>Şəhər mərkəzində tarixi binalar boyunca gəzinti marşrutu.</span></summary><p>Şəhərin mərkəzi küçəsində tarixi binalara, mağazalara və yerli kafe məkanlarına piyada bax.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Gəncə Dövlət Kukla Teatrı</strong><span>19-cu əsr Lüteran kilsəsində yerləşən teatr binası.</span></summary><p>Teatr 19-cu əsrdə inşa edilmiş Lüteran kilsəsi binasında fəaliyyət göstərir.</p></details></li>
+                        </ul>
+                        <a class="official-link" href="https://azerbaijan.travel/trip-to-ganja" target="_blank" rel="noopener">Rəsmi turizm məlumatı <span aria-hidden="true">↗</span></a>
+                    </div>
+                    </details>
+                </article>
+                <article class="place-card card-lankaran" data-category="təbiət mədəniyyət" data-name="Lənkəran">
+                    <details class="place-details">
+                    <summary class="place-link" aria-label="Lənkəran məkan məlumatını aç">
+                        <div class="place-visual visual-lankaran"><span class="visual-tag">CƏNUB</span><span class="visual-symbol" aria-hidden="true">L</span><span class="visual-coordinate">38° 45′ N</span></div>
+                        <div class="place-info"><div><p class="place-type">Təbiət <span>·</span> Mədəniyyət</p><h3>Lənkəran</h3></div><span class="card-arrow" aria-hidden="true">↓</span></div>
+                    </summary>
+                    <div class="place-description">
+                        <p class="detail-intro">Lənkəranın şəhər irsini Xəzər sahili, meşələr və qorunan təbiət əraziləri ilə birləşdir.</p>
+                        <h4>Gəzməli yerlər</h4>
+                        <ul class="sight-list">
+                            <li><details class="sight-detail"><summary><strong>Mir Əhməd xanın evi — Tarix-Diyarşünaslıq Muzeyi</strong><span>Şəhərin tarixi və memarlığı haqqında muzey.</span></summary><p>1912-ci ildə tikilən ev Azərbaycan və Avropa memarlıq üslublarını birləşdirir. Muzeydə xanın ailəsinə aid əşyalar və tarixi artefaktlar nümayiş olunur.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Qara qumlu çimərlik</strong><span>Xəzər sahilindəki qara qumlu çimərlik məkanı.</span></summary><p>Lənkəran sahilində dayaz sulu qara qumlu çimərlik var; sahil fəaliyyəti üçün getməzdən əvvəl yerli şəraiti yoxla.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Hirkan Milli Parkı və Xanbulan gölü</strong><span>Meşə mənzərələri, təbiət gəzintisi və istirahət dayanacağı.</span></summary><p>Hirkan meşələri və Xanbulan gölü ətrafında piyada marşrutları, düşərgə və piknik imkanları mövcuddur.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Qızılağac Milli Parkı</strong><span>Xəzər sahilində yerləşən, su quşları ilə tanınan qorunan ərazi.</span></summary><p>Qoruq sahilyanı bataqlıqları və köçəri su quşları ilə tanınır. Təbiəti qoruma qaydalarına əməl et və ziyarət şəraitini əvvəlcədən öyrən.</p></details></li>
+                            <li><details class="sight-detail"><summary><strong>Böyük bazar və Bazar məscidi</strong><span>Yerli bazar həyatı və tarixi məscidlə tanış ol.</span></summary><p>Böyük və Kiçik bazar sahələrində yerli məhsullara və sənətkarlıq nümunələrinə bax; bazarın sonunda Bazar məscidi yerləşir.</p></details></li>
+                        </ul>
+                        <a class="official-link" href="https://azerbaijan.travel/explore-lankarans-nature-reserves" target="_blank" rel="noopener">Rəsmi turizm məlumatı <span aria-hidden="true">↗</span></a>
+                    </div>
+                    </details>
+                </article>
+            </div>
+            <p id="empty-state" class="empty-state" hidden>Bu axtarışa uyğun məkan tapılmadı. Başqa söz yoxla.</p>
+            <p class="results-count" id="results-count">6 məkan göstərilir <span>·</span> virtual səyahət üçün</p>
+        </section>
+
+        <section id="haqqinda" class="about-strip" aria-label="Layihə haqqında">
+            <span class="about-mark" aria-hidden="true">✳</span>
+            <p>Bu, sənin <strong>Virtual Azərbaycan</strong> səyahətinin başlanğıcıdır.</p>
+            <a href="#ana">Yuxarı qayıt <span aria-hidden="true">↑</span></a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#ana"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>virtual<span class="brand-accent">azərbaycan</span></span></a>
+        <p>Yaxınını seç. Yeni bir yol tap.</p>
+        <span class="footer-year">© 2026 · Virtual Azərbaycan</span>
+    </footer>
+</body>
+</html>
